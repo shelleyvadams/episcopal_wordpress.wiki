@@ -2,20 +2,23 @@ The six themes fall into two families, each with three color variations. The fir
 
 The themes were designed by [John Balnaves][JB] for The Episcopal Church.
 
-
 ## Issues
 
 ### Duplicate files
 
 Many files are duplicated within the themes:
 
-* *29 files* are identical in all six themes;
-* *one file* (`parts/shared/html-header.php`) is identical in five themes (all except `designtwo`);
-* *14 files* are identical in the three `designone` themes;
-* *nine files* are identical in the three `designtwo` themes;
-* *three files* are identical in `designtwo` and `designtwo_purple`;
-* *one file* (`parts/shared/header.php`) is identical in `designtwo_purple` and `designtwo_teal`; and
-* oddly, *one file* (`img/border.png`) is identical in `designone` and `designtwo_teal`.
+* __29__ files are identical in all six themes
+  * __9__ from [Starkers][S]
+  * __13__ from [WPAlchemy][WPA]
+  * __6__ custom using [WPAlchemy][WPA]
+  * __one__ logo of The Episcopal Church (`img/logo.png`)
+* __one__ file (`parts/shared/html-header.php`) is identical in five themes (all except `designtwo`)
+* __14__ files are identical in the three `designone` themes
+* __9__ files are identical in the three `designtwo` themes
+* __3__ files are identical in `designtwo` and `designtwo_purple`
+* __one__ file (`parts/shared/header.php`) is identical in `designtwo_purple` and `designtwo_teal` and
+* __one__ file (`img/border.png`) is identical, oddly, in `designone` and `designtwo_teal`
 
 ### Thumbnail images
 
@@ -23,12 +26,16 @@ Thumbnail images included in these themes are not actual screen capture images. 
 
 ## Third-party theme components
 
+### Starkers
+
+Some duplicate files appear to be based on Viewport Industries' [Starkers][S] v4.0. The Starkers theme is available under GPLv2.
+
 ### WPAlchemy
 
-Twelve of the 29 identical files appear to be from [WPAlchemy][WPA] v1.5.2. Another six of these files (found in the `metaboxes` directories) follow the WPAlchemy filename pattern.
-
-The [WPAlchemy framework][WPA] is available under the [MIT license][MIT]. 
+Other duplicate files appear to be based on Farinspace's [WPAlchemy][WPA] v1.5.2. The WPAlchemy framework is available under the [MIT license][MIT]. [Documentation][WPAdoc] is on the Farinspace website.
 
 [WPA]: https://github.com/farinspace/wpalchemy
+[WPAdoc]: http://www.farinspace.com/wpalchemy-metabox/
 [MIT]: http://en.wikipedia.org/wiki/MIT_License
 [JB]: http://johnbalnaves.com/
+[S]: https://github.com/viewportindustries/starkers
