@@ -1,5 +1,8 @@
 The six themes fall into two families, each with three color variations. The first, `designone`, comes in <span style="color:#036cb6">blue</span>, <span style="color:#d11242">red</span>, and <span style="color:#35bdb2">teal</span>. The second, `designtwo`, comes in <span style="color:#f8971d">orange</span>, <span style="color:#332a86">purple</span>, and <span style="color:#35bdb2">teal</span>.
 
+The themes were designed by [John Balnaves][JB] for The Episcopal Church.
+
+
 ## Issues
 
 ### Duplicate files
@@ -22,9 +25,10 @@ Thumbnail images included in these themes are not actual screen capture images. 
 
 ### WPAlchemy
 
-Twelve of the 29 identical files appear to be from [WPAlchemy][1] v1.5.2. Another six of these files (found in the `metaboxes` directories) follow the WPAlchemy filename pattern.
+Twelve of the 29 identical files appear to be from [WPAlchemy][WPA] v1.5.2. Another six of these files (found in the `metaboxes` directories) follow the WPAlchemy filename pattern.
 
-The [WPAlchemy framework][1] is available under the [MIT license][2]. 
+The [WPAlchemy framework][WPA] is available under the [MIT license][MIT]. 
 
-[1]: https://github.com/farinspace/wpalchemy
-[2]: http://en.wikipedia.org/wiki/MIT_License
+[WPA]: https://github.com/farinspace/wpalchemy
+[MIT]: http://en.wikipedia.org/wiki/MIT_License
+[JB]: http://johnbalnaves.com/
