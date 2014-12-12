@@ -8,13 +8,13 @@ The themes were designed by [John Balnaves][JB] for The Episcopal Church.
 
 Many files were duplicated (a few differed only by whitespace) within the themes:
 
-* __30__ files in all six themes, most of these related to [[third-party components]].
-  * __10__ from [Starkers][S]
+* __31__ files in all six themes, most of these related to [[third-party components]].
+  * __11__ from [Starkers][S]
   * __13__ from [WPAlchemy][WPA]
   * __6__ custom using [WPAlchemy][WPA]
   * __one__ logo of The Episcopal Church (`img/logo.png`)
-* __14__ files in the three `designone` themes
-* __13__ files in the three `designtwo` themes
+* __13__ files in the three `designone` themes
+* __12__ files in the three `designtwo` themes
 * __one__ file (`img/border.png`), oddly, in `designone` and `designtwo_teal`
 
 ### Thumbnail images
